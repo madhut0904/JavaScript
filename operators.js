@@ -61,18 +61,28 @@ console.log("!e:", !e);//logical NOT operator
 
 console.log("--------------------------------------------------");
 
-//conditional operator
-let age = 18;
-let mode ="dark";
-let color;
-if (mode === "dark") {
-    color = "black";
-}
-if (mode === "light") {
-    color = "white";
-}
-console.log(color);
 
+//if else statement
+let marks = 75;
+if (marks >= 90) {
+    console.log("Grade: A");
+}else if (marks >= 80) {
+    console.log("Grade: B");
+} else {
+    console.log("Grade: C");
+}
 console.log("--------------------------------------------------");
-
-
+//if statement
+let age = 18;
+if (age >= 18) {
+    console.log("You are eligible to vote.");
+}
+console.log("--------------------------------------------------");
+//else if statement
+let score = 85;
+if (score >= 90) {
+    console.log("Grade: A");
+}else{
+    console.log("Grade: B");
+}
+console.log("--------------------------------------------------");
