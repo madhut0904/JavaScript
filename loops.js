@@ -42,3 +42,19 @@ let student = {
 for (let key in student) {
     console.log(key + ":", student[key]);
 }
+
+//practice
+//create a game where the user has to guess a number between 1 and 10. The user has 3 attempts to guess the correct number. If the user guesses correctly, display a success message. If the user runs out of attempts, display a failure message.
+let randomNumber = Math.floor(Math.random() * 10) + 1;
+let attempts = 3;
+for (let i = 0; i < attempts; i++) {
+    let userGuess = parseInt(prompt("Guess a number between 1 and 10:"));
+    if (userGuess === randomNumber) {
+        console.log("Congratulations! You guessed the correct number.");
+        break;
+    } else if (i === attempts - 1) {
+        console.log("Sorry, you ran out of attempts. The correct number was:", randomNumber);
+    } else {
+        console.log("Try again.");
+    }
+}
