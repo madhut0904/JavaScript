@@ -25,3 +25,8 @@ console.log(str6.replace("JavaScript", "coding")); // "I love coding!"
 //charAt
 let str7 = "JavaScript";
 console.log(str7.charAt(4)); // "S"
+
+
+let fullName = prompt("Enter your full name without spaces: ");
+
+console.log("@" + fullName + fullName.length );
