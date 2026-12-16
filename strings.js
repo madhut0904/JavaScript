@@ -13,3 +13,4 @@ let object = {
     age: 25,
 }
 console.log(`My name is ${object.name} and I am ${object.age} years old.`);//string interpolation
+
