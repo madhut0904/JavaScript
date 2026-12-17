@@ -28,5 +28,4 @@ console.log(str7.charAt(4)); // "S"
 
 
 let fullName = prompt("Enter your full name without spaces: ");
-
 console.log("@" + fullName + fullName.length );
