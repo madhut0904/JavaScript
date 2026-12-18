@@ -141,3 +141,9 @@ console.log(companies);
 //add "Oracle" at the end of the array
 companies.push("Oracle");
 console.log(companies);
+
+
+
+
+
+
