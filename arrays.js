@@ -126,3 +126,18 @@ console.log("--------------------------------------------------");
 fruits2.splice(1, 0, "pear"); // adds "pear" at index 1
 console.log(fruits2);
 console.log("--------------------------------------------------");
+
+
+
+//practice3
+let companies = ["Google", "Microsoft", "Apple", "Amazon","Facebook","Twitter","Netflix","Tesla"];
+console.log(companies);
+//remove the first company
+companies.shift();
+console.log(companies);
+//remove apple and add ibm in its place
+companies.splice(2, 1, "IBM");
+console.log(companies);
+//add "Oracle" at the end of the array
+companies.push("Oracle");
+console.log(companies);
