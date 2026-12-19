@@ -21,8 +21,48 @@ console.log("--------------------------------------------------");
 
 //function-> 2numbers,sum
 function sum(x,y) {
-s =x+y;
+    let s = x+y;
 return s;
 }
 let val =sum(3,4);
 console.log(val)
+console.log("--------------------------------------------------");  
+
+function sum1(x,y) {
+    let s = x+y;
+    console.log(s);
+return s;
+let val1 =sum1(5,6);
+console.log(val1);
+console.log(x)
+}
+
+
+
+//arrow function
+function add(x,y) {
+    return x+y;
+}
+const add1 = (x,y) => {
+    console.log(x+y);
+}
+const mul = (x,y) => {
+    console.log(x*y);
+}
+
+const arrowSum = (x,y) => x+y;
+const printhello = () =>{
+     console.log("hello");
+}
+
+
+//practice
+function countVowels(str) {
+    let count = 0;
+    for (const char of str){
+        if(char === 'a' || char === 'e' || char === 'i' || char === 'o' || char === 'u'){
+            count++;
+        }
+    }
+    return count;
+}
