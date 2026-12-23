@@ -23,3 +23,6 @@ console.log(document.body.children); //children property returns a live HTMLColl
  //Query selector : querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
  let domLearningElementQuery = document.querySelector("h1#dom");
  console.dir(domLearningElementQuery);
+
+
+ 
