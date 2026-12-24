@@ -28,7 +28,19 @@
 //  //property : innerHTML property sets or returns the HTML content (inner HTML) of an element. It allows you to change the content of an element in the DOM.
 //  domLearningElementQuery.innerHTML = "DOM Manipulation is fun!"; //changing the content of the h1 element with id "dom"
 
-let div = document.querySelector("div");
-console.dir(div); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
-color = "red"; //changing the color of the div element to red
-div.style.color = color; //style property allows you to access and manipulate the inline styles of an element in the DOM. It allows you to change the appearance of an element by modifying its CSS properties.
+// let div= document.querySelector("div");
+// console.dir(div); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
+
+
+// //innerHTML property sets or returns the HTML content (inner HTML) of an element. It allows you to change the content of an element in the DOM.
+// div.innerHTML = "<h1>DOM Manipulation is fun!</h1>"; //changing the content of the div element
+// console.log(div.innerHTML); //getting the content of the div element
+
+// //textContent property sets or returns the text content of an element and all its descendants. It allows you to change the text content of an element in the DOM.
+// div.textContent = "<h1>DOM Manipulation is fun!</h1>";
+// console.log(div.textContent); //getting the text content of the div element
+
+let h2 = document.querySelector("h2");
+console.dir(h2.innerText); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
+
+h2.innerText = h2.innerText + "<h1>DOM Manipulation is fun!</h1>";
