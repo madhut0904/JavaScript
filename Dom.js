@@ -45,15 +45,29 @@
 
 // h2.innerText = h2.innerText + "<h1>DOM Manipulation is fun!</h1>";
 
-let div = document.querySelector("div");
-div.style.backgroundColor = "blue"; //style property sets or returns the inline style of an element. It allows you to change the style of an element in the DOM.
-div.style.color = "white";
-div.style.border = "2px solid black";
-div.style.fontSize = "20px";
-console.dir(div); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
+// let div = document.querySelector("div");
+// div.style.backgroundColor = "blue"; //style property sets or returns the inline style of an element. It allows you to change the style of an element in the DOM.
+// div.style.color = "white";
+// div.style.border = "2px solid black";
+// div.style.fontSize = "20px";
+// console.dir(div); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
 
-let id = div.getAttribute("id"); //getAttribute() method returns the value of a specified attribute on the element. It allows you to access the attributes of an element in the DOM.
-console.log(id); //getting the value of the id attribute of the div element
+// let id = div.getAttribute("id"); //getAttribute() method returns the value of a specified attribute on the element. It allows you to access the attributes of an element in the DOM.
+// console.log(id); //getting the value of the id attribute of the div element
+
+// let para = document.querySelector(".para");
+// console.dir(para.getAttribute("class","newclass")); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
+
+let newBtn = document.createElement("button"); //createElement() method creates a new HTML element specified by tagName. It allows you to create new elements in the DOM.
+newBtn.innerText = "Click Me!";
+console.log(newBtn); //getting the newly created button element
+
+let div = document.querySelector("div");
+div.after(newBtn); //after() method adds a new child node to an element after the specified reference node. It allows you to add new elements to the DOM.
+
+let newHeading = document.createElement("h1");
+newHeading.innerHTML = "DOM Manipulation is fun!";
+document.querySelector("body").prepend(newHeading); //prepend() method adds a new child node to an element before the specified reference node. It allows you to add new elements to the DOM.
 
 let para = document.querySelector(".para");
-console.dir(para.getAttribute("class","newclass")); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
+para.remove(); //remove() method removes the specified element from the DOM. It allows you to delete elements from the DOM.
