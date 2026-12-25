@@ -58,16 +58,30 @@
 // let para = document.querySelector(".para");
 // console.dir(para.getAttribute("class","newclass")); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
 
-let newBtn = document.createElement("button"); //createElement() method creates a new HTML element specified by tagName. It allows you to create new elements in the DOM.
+// let newBtn = document.createElement("button"); //createElement() method creates a new HTML element specified by tagName. It allows you to create new elements in the DOM.
+// newBtn.innerText = "Click Me!";
+// console.log(newBtn); //getting the newly created button element
+
+// let div = document.querySelector("div");
+// div.after(newBtn); //after() method adds a new child node to an element after the specified reference node. It allows you to add new elements to the DOM.
+
+// let newHeading = document.createElement("h1");
+// newHeading.innerHTML = "DOM Manipulation is fun!";
+// document.querySelector("body").prepend(newHeading); //prepend() method adds a new child node to an element before the specified reference node. It allows you to add new elements to the DOM.
+
+// let para = document.querySelector(".para");
+// para.remove(); //remove() method removes the specified element from the DOM. It allows you to delete elements from the DOM.
+
+
+let newBtn = document.createElement("button");
 newBtn.innerText = "Click Me!";
-console.log(newBtn); //getting the newly created button element
 
-let div = document.querySelector("div");
-div.after(newBtn); //after() method adds a new child node to an element after the specified reference node. It allows you to add new elements to the DOM.
+newBtn.style.backgroundColor = "blue";
+newBtn.style.color = "white";
+newBtn.style.border = "2px solid black";
+newBtn.style.fontSize = "20px";
 
-let newHeading = document.createElement("h1");
-newHeading.innerHTML = "DOM Manipulation is fun!";
-document.querySelector("body").prepend(newHeading); //prepend() method adds a new child node to an element before the specified reference node. It allows you to add new elements to the DOM.
+document.querySelector("body").prepend(newBtn); //prepend() method adds a new child node to an element before the specified reference node. It allows you to add new elements to the DOM.
 
-let para = document.querySelector(".para");
-para.remove(); //remove() method removes the specified element from the DOM. It allows you to delete elements from the DOM.
+//qs2
+let para = document.querySelector("p");
