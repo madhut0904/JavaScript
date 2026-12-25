@@ -46,6 +46,10 @@
 // h2.innerText = h2.innerText + "<h1>DOM Manipulation is fun!</h1>";
 
 let div = document.querySelector("div");
+div.style.backgroundColor = "blue"; //style property sets or returns the inline style of an element. It allows you to change the style of an element in the DOM.
+div.style.color = "white";
+div.style.border = "2px solid black";
+div.style.fontSize = "20px";
 console.dir(div); //querySelector() method returns the first element that matches a specified CSS selector(s) in the document. It allows you to access and manipulate elements in the DOM using CSS selectors.
 
 let id = div.getAttribute("id"); //getAttribute() method returns the value of a specified attribute on the element. It allows you to access the attributes of an element in the DOM.
