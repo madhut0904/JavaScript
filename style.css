@@ -11,10 +11,16 @@ body{
     background-color: rgb(152, 193, 221);
     color: rgb(172, 64, 64);
 }
-#box{
-    background-color: rgb(28, 108, 162);
-    color: rgb(15, 14, 14);
-    border: 2px solid black;
-    width: 200px;
-    height: 200px;
+div{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
 }
+/* 
+
+*/
+/* .content{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+} */
